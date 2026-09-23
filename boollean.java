@@ -1,0 +1,6 @@
+/**
+ * boollean
+ */
+public class boollean {
+
+}
