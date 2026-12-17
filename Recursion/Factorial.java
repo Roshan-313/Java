@@ -1,0 +1,21 @@
+package Recursion;
+
+public class Factorial 
+{
+    static int fact = 1;
+    static void fact(int n)
+    {
+        if(n == 0)
+        {
+            System.out.println(fact);
+            return ;
+        }
+        fact = fact * n;
+        fact(n-1);
+    }
+    public static void main(String[] args)
+    {
+        fact(5);
+    }
+    
+}
